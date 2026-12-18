@@ -1,0 +1,141 @@
+[
+  {
+    "id": "cascade-indie-brass-night",
+    "title": "Cascade Indie & Brass Night",
+    "category": "Concert",
+    "date": "Saturday, February 20, 2027",
+    "short_date": "FEB 20",
+    "time": "7:00 PM – 11:30 PM",
+    "venue": "Revolution Hall",
+    "city": "SE Portland, OR",
+    "price": "$38",
+    "featured": true,
+    "hero_spotlight": true,
+    "photo_query": "indie concert live band stage crowd",
+    "photo_orientation": "landscape",
+    "summary": "A high-energy winter auditorium bill pairing Portland indie-folk trio Birch & Wire with nine-piece horn collective Brassworks.",
+    "description": "Shake off the February rain inside Revolution Hall's timber-vaulted auditorium. Three Pacific Northwest acts share one stage with custom analog lighting, local cider pours in the lobby, and zero barrier between the brass section and the front row.",
+    "schedule": [
+      "7:00 PM — Doors & Vinyl Lounge in the Balcony Bar",
+      "8:00 PM — Opening Set: Mara & The Harbor Tides",
+      "9:15 PM — Birch & Wire",
+      "10:15 PM — Brassworks (Full 9-Piece Live Set)"
+    ]
+  },
+  {
+    "id": "pacific-craft-print-fair",
+    "title": "Pacific Craft & Printmaking Fair",
+    "category": "Festival",
+    "date": "Sunday, March 14, 2027",
+    "short_date": "MAR 14",
+    "time": "10:00 AM – 6:00 PM",
+    "venue": "Castaway Warehouse",
+    "city": "NW Portland, OR",
+    "price": "$15 (Kids free)",
+    "featured": true,
+    "hero_spotlight": false,
+    "photo_query": "handmade pottery craft market table",
+    "photo_orientation": "landscape",
+    "summary": "Sixty independent printmakers, ceramicists, letterpress studios, and small-batch roasters under one industrial skylight roof.",
+    "description": "Meet the makers behind the Northwest's sharpest poster art, zines, stoneware, and textiles. Live screen-printing demos run every hour on the south floor, alongside street tacos and espresso from local carts.",
+    "schedule": [
+      "10:00 AM — Early Bird Entry & Espresso Bar",
+      "11:30 AM — Live Risograph & Screen-Printing Demo",
+      "1:30 PM — Acoustic Patio Set by North Bank Trio",
+      "4:00 PM — Poster Auction for Community Youth Arts"
+    ]
+  },
+  {
+    "id": "build-local-makers-summit",
+    "title": "Build Local: Independent Makers Summit",
+    "category": "Conference",
+    "date": "Thursday, April 8, 2027",
+    "short_date": "APR 08",
+    "time": "8:30 AM – 6:30 PM",
+    "venue": "Ecotrust Natural Capital Center",
+    "city": "Pearl District, Portland",
+    "price": "$145",
+    "featured": true,
+    "hero_spotlight": false,
+    "photo_query": "conference speaker audience auditorium documentary",
+    "photo_orientation": "landscape",
+    "summary": "A practical, no-fluff single-day conference for studio founders, event producers, and independent creative businesses.",
+    "description": "Skip the corporate buzzwords. Twelve founders share real numbers on sustainable event production, neighborhood venues, studio financing, and building loyal local audiences—followed by small-table critiques and an evening rooftop mixer.",
+    "schedule": [
+      "8:30 AM — Registration, Pastries & Open Coffee",
+      "9:30 AM — Keynote: Keeping Culture Independent",
+      "11:15 AM — Breakout Panels: Venues, Pricing & Partnerships",
+      "2:00 PM — Peer Critique Roundtables",
+      "5:00 PM — Terrace Mixer"
+    ]
+  },
+  {
+    "id": "hearth-sourdough-workshop",
+    "title": "Hands-On Sourdough & Hearth Cooking",
+    "category": "Workshop",
+    "date": "Saturday, April 24, 2027",
+    "short_date": "APR 24",
+    "time": "1:00 PM – 4:30 PM",
+    "venue": "Laurelhurst Conservatory Kitchen",
+    "city": "NE Portland, OR",
+    "price": "$85",
+    "featured": true,
+    "hero_spotlight": false,
+    "photo_query": "artisan baking bread workshop hands flour",
+    "photo_orientation": "landscape",
+    "summary": "Twelve aprons, wood-fired ovens, heritage grains, and a family-style supper around the long oak table.",
+    "description": "Led by head baker Tomas Lindqvist, this small-group afternoon workshop covers natural fermentation, shaping high-hydration country loaves, and charring seasonal spring vegetables in a wood hearth. Every guest leaves with live starter and a baked boule.",
+    "schedule": [
+      "1:00 PM — Starter Science & Mixing Country Dough",
+      "2:15 PM — Folding, Shaping & Scoring Techniques",
+      "3:30 PM — Hearth Firing & Seasonal Spread Prep",
+      "4:00 PM — Shared Table Tasting & Q&A"
+    ]
+  },
+  {
+    "id": "hawthorne-wedding-showcase",
+    "title": "Hawthorne Courtyard Wedding Showcase",
+    "category": "Wedding",
+    "date": "Sunday, May 16, 2027",
+    "short_date": "MAY 16",
+    "time": "2:00 PM – 7:00 PM",
+    "venue": "Blockhouse & Pomarius Nursery",
+    "city": "NW Portland, OR",
+    "price": "$25 ($40 per couple)",
+    "featured": false,
+    "hero_spotlight": false,
+    "photo_query": "outdoor garden wedding reception dinner string lights",
+    "photo_orientation": "landscape",
+    "summary": "An intimate twilight open house set inside a lush glass conservatory and brick courtyard with live strings and seasonal tastings.",
+    "description": "Walk through real styled ceremony and reception layouts—no trade-show pipe-and-drape booths. Sample seasonal family-style menus, hear live acoustic ensembles, and talk directly with florists, photographers, and day-of coordinators.",
+    "schedule": [
+      "2:00 PM — Conservatory Welcome & Sparkling Cider",
+      "3:00 PM — Live String Quartet Ceremony Walkthrough",
+      "4:30 PM — Courtyard Long-Table Culinary Tasting",
+      "6:00 PM — Golden Hour Lighting & DJ Vinyl Showcase"
+    ]
+  },
+  {
+    "id": "willamette-solstice-gathering",
+    "title": "Willamette Riverfront Solstice Gathering",
+    "category": "Festival",
+    "date": "Saturday, June 19, 2027",
+    "short_date": "JUN 19",
+    "time": "3:00 PM – 11:00 PM",
+    "venue": "Waterfront Park South Bowl",
+    "city": "Downtown Portland, OR",
+    "price": "$45 Early Bird",
+    "featured": true,
+    "hero_spotlight": false,
+    "photo_query": "outdoor summer music festival sunset crowd",
+    "photo_orientation": "landscape",
+    "summary": "Two riverfront stages, twilight long-table street food, and eight hours of soul, cumbia, and indie rock on the longest day of the year.",
+    "description": "Our flagship summer celebration returns to the riverfront lawn. Bring a blanket for afternoon acoustic sets, wander the night market alley at dusk, and dance under the Hawthorne Bridge lights until 11 PM.",
+    "schedule": [
+      "3:00 PM — Gates Open & Riverfront Food Alley",
+      "4:30 PM — Lawn Stage: Cumbia Del Norte",
+      "7:15 PM — Sunset Set: The Red Cedar Band",
+      "9:15 PM — Headliner: Solis & The River Horns"
+    ]
+  }
+]
